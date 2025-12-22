@@ -1,4 +1,5 @@
 s = input().split()
+save = []
 for i in range(len(s)):
     word = list(s[i])
     l, r = 0, len(word) - 1

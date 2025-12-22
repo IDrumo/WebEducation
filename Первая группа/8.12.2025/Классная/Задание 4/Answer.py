@@ -28,3 +28,10 @@ def closest_sum(numbers, target):
 print(closest_sum([-2, 0, 1, 3, 5], 4))  # 4
 print(closest_sum([1, 2, 4, 8], 6))  # 6
 print(closest_sum([1, 3, 5, 9], 10))  # 10 (1+9)
+
+# print(len('adjfhk'))
+
+str = 'ajhk asfasd'.split()
+print(type(str[0]))
+
+print(str[0][0])
